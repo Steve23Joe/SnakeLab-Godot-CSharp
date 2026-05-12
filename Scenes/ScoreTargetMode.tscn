@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d26qmmio8hlbw"]
+
+[ext_resource type="Script" uid="uid://d1f68wmel15g1" path="res://Scripts/ScoreTargetMode.cs" id="1_6rc2k"]
+
+[node name="ScoreTargetMode" type="Node2D" unique_id=1944181027]
+script = ExtResource("1_6rc2k")

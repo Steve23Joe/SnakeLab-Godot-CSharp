@@ -1,0 +1,24 @@
+# Godot generated files
+.godot/
+.import/
+export_presets.cfg
+
+# C# build files
+bin/
+obj/
+.vs/
+*.csproj.user
+
+# Exported builds
+Builds/
+Exports/
+*.exe
+*.pck
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://q8j2yvslvh7e"]
+
+[ext_resource type="Script" uid="uid://b0m0gitqbkgi" path="res://Scripts/EndlessMode.cs" id="1_byoq4"]
+
+[node name="EndlessMode" type="Node2D" unique_id=1130937577]
+script = ExtResource("1_byoq4")
