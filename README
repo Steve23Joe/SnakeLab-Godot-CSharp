@@ -1,0 +1,43 @@
+# Snake Lab - Godot C# Demo
+
+A Godot 4 C# snake game demo with a snake-controlled menu and multiple gameplay modes.
+
+## Features
+
+- Snake-controlled main menu
+- Endless Mode
+- Countdown Mode
+- Score Target Mode
+- Combo system
+- Golden bean system
+- Dynamic speed increase
+- Menu BGM, gameplay BGM, and food pickup sound effect
+- Right-side mode information panel
+
+## Controls
+
+### Main Menu
+- Move snake: WASD / Arrow Keys
+- Enter mode: Move into a mode portal
+
+### Gameplay
+- Move: WASD / Arrow Keys
+- Pause: P / Esc
+- Restart: R
+- Return to menu: M
+
+## Modes
+
+### Endless Mode
+Survive as long as possible and get the highest score.
+
+### Countdown Mode
+Score as much as possible in 60 seconds. Final score is rated from 1 to 3 stars.
+
+### Score Target Mode
+Reach the target score before crashing.
+
+## Engine
+
+- Godot 4 .NET
+- C#
